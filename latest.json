@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "versionCode": 18,
-  "versionName": "0.9.9",
-  "arm64": "https://github.com/pk72826143/rush-releases/releases/download/v0.9.9/Rush-0.9.9-ARM64.apk",
-  "sizeArm64": 31841013,
-  "sha256Arm64": "deb9ef26d3420144c306b90bf42516e4908493e623f3b9f2a7fda2d1acc2c730",
-  "arm32": "https://github.com/pk72826143/rush-releases/releases/download/v0.9.9/Rush-0.9.9-ARM32.apk",
-  "sizeArm32": 29006587,
-  "sha256Arm32": "46c6441b78342974ba14a3d4358b91d0487762b3b97e608ebe31a5443514f2fe",
-  "signature": "rbUs9JQcmHDKD2e7RDs18d63APxPgUx0S1nCnVswpX9Rzpu1JBiZ5W9uVrjGn4zdXDA41IycsFKTMU/mzUkoKIOAdqDmK9/pXHan73e/D/0oaHCFHSUnm5JsTFUMs7d2PmcFki5j3CZ/IJwHjT5kQjKUuq7gWSJ5jy//I/mSQdhJLsJ5jD0H20p62NfWave81ITprxcrZfsAIqx6FqAS/w9yEGFShntLSUCRwz9UFDNcTVRcobGpacCYIGjL1aV08kgGO+/wZCc6crZndWqLlEdNuIEJpTtHrm7TcyrXqgT8HN838PxY0Cn7sh/I1H4hMUuUTckcncvmX4xNtAxodze2hAXR5GADi/EGPHn2fazuaI2jfm0hi6FUHkNNTPl62c27c/tqkm1vq1lPNL8Ux/gQ+7oBA6K0fpjYuC/hYSyalde6IiGJC8+hq4ty7gjgisUS0x3VxA0ra8ZKUDcnTjgHJ+WaHAZaZ7S4jCGXrZ31Z8Gjh/R+1qDG880sW9HG"
+  "versionCode": 19,
+  "versionName": "1.0.0-rc.1",
+  "arm64": "https://github.com/pk72826143/rush-releases/releases/download/v1.0.0-rc.1/Rush-1.0.0-rc.1-ARM64.apk",
+  "sizeArm64": 31849278,
+  "sha256Arm64": "63a927f787c3f9527f6f5f27e875bab7b501ef380eff7dcc9842004bf1dc9ebe",
+  "arm32": "https://github.com/pk72826143/rush-releases/releases/download/v1.0.0-rc.1/Rush-1.0.0-rc.1-ARM32.apk",
+  "sizeArm32": 29014852,
+  "sha256Arm32": "65f2e672647ed47f23a1f50736dc7f5dab3fd8ab971ccfe27edf15b3f950882d",
+  "signature": "FnYen+lz6g8TNJqorYGp5mRoUxAlMO9iRJXAVEOk/FBrfI/1l8U3HTaB4eLB7JaKoMle9QWWyxLaMZ/jqgf+gMdrS6ldM54XVNadAUoV9LFRl9JTUKrxZvlz5c44dkwrdHJCxLseVsZryXTL+KvdRbQSMjWN3N7+f7yh5SzxxfKqk01EO7fcp2hBYWGd8o5Yok/7E20CHJjjRRm0rBSE9OUXUCPU+zA0T14Xpx/vb0foMJ1ncdE287Le5F/oDAuHv2xJioR2GuoP9HVqi04yWgUq2isIgStsgimTZKEohRRM5PEk/cb8vMB57fyHkyTKyA04t+SxvO6LTjeh0Uvl9idgPcIT6g1LDBnM5eXTZFjL+5X+hjGQ5kwMXp0QhplSXZfW9rI+X4VsiM6bLRz96mc2+7AOFJymNsxyRdyYkkhly4vd4FpVZY461AGIWA7LBPC93PDjlGqb432AU3zOybQc4Jzl9LDypouHGpdnbgkgKAodSURJ93+Jkeg4jSAt"
 }
