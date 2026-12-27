@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "versionCode": 17,
-  "versionName": "0.9.8",
-  "arm64": "https://github.com/pk72826143/rush-releases/releases/download/v0.9.8/Rush-0.9.8-ARM64.apk",
+  "versionCode": 18,
+  "versionName": "0.9.9",
+  "arm64": "https://github.com/pk72826143/rush-releases/releases/download/v0.9.9/Rush-0.9.9-ARM64.apk",
   "sizeArm64": 31841013,
-  "sha256Arm64": "096d51bef196c3761b24ed02a85020656be7462b394fa2628893dc4bbf47fcf3",
-  "arm32": "https://github.com/pk72826143/rush-releases/releases/download/v0.9.8/Rush-0.9.8-ARM32.apk",
-  "sizeArm32": 29002491,
-  "sha256Arm32": "1ecbee126d6b9a0f80ff35b16d6d97c1151a7e3bbb716c65cf5954eb701439a8",
-  "signature": "iL0uYBsH2PuKM1uzpsVN0HpS4DhygG4HL54a26YvRzc8jt3Y7WtqJK4wf95CpYyeoW+3a9/hmXwHgEswN0F5n5aiLXpLUBLk7GNcJUHMAyRq5VgAJACtMPpAdL78oCOsJp34adGQmmvNVQNPm7GAhEP8llrA5aRLVhsVQLFknxDQ2Wi2ZH6ctM2l7VPxDLKmS9PTutXNXDfOFCVQ/R8UnqSTSptZUJARUomfeVqsdWfTrieiJRET8mLhevzA+PeWCwI5RTcJvr+v/Tf8Q5jhlZsTM88q6zzn0kIziabPSzYFwuyswCshCNxKd0fkkevSS6ObX2v7HAxj5wJckL4HYEzUBh1DBFtuC1QSNywYwraOFhywdIAyAgqDn7ld8OQVsnS9VrfqSVrRGOiswKvs6Miiv0FrFes2UhZvSC4hk+wpsqo38/oE350bWabnuNysQ8GvaG8HxpteYhe6T1sHM5PGgFuB5Bfk4+hvyvSzkxSA99yr1dmkmKGhEOn0Iios"
+  "sha256Arm64": "deb9ef26d3420144c306b90bf42516e4908493e623f3b9f2a7fda2d1acc2c730",
+  "arm32": "https://github.com/pk72826143/rush-releases/releases/download/v0.9.9/Rush-0.9.9-ARM32.apk",
+  "sizeArm32": 29006587,
+  "sha256Arm32": "46c6441b78342974ba14a3d4358b91d0487762b3b97e608ebe31a5443514f2fe",
+  "signature": "rbUs9JQcmHDKD2e7RDs18d63APxPgUx0S1nCnVswpX9Rzpu1JBiZ5W9uVrjGn4zdXDA41IycsFKTMU/mzUkoKIOAdqDmK9/pXHan73e/D/0oaHCFHSUnm5JsTFUMs7d2PmcFki5j3CZ/IJwHjT5kQjKUuq7gWSJ5jy//I/mSQdhJLsJ5jD0H20p62NfWave81ITprxcrZfsAIqx6FqAS/w9yEGFShntLSUCRwz9UFDNcTVRcobGpacCYIGjL1aV08kgGO+/wZCc6crZndWqLlEdNuIEJpTtHrm7TcyrXqgT8HN838PxY0Cn7sh/I1H4hMUuUTckcncvmX4xNtAxodze2hAXR5GADi/EGPHn2fazuaI2jfm0hi6FUHkNNTPl62c27c/tqkm1vq1lPNL8Ux/gQ+7oBA6K0fpjYuC/hYSyalde6IiGJC8+hq4ty7gjgisUS0x3VxA0ra8ZKUDcnTjgHJ+WaHAZaZ7S4jCGXrZ31Z8Gjh/R+1qDG880sW9HG"
 }
