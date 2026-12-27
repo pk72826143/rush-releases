@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "versionCode": 15,
-  "versionName": "0.9.6",
-  "arm64": "https://github.com/pk72826143/rush-releases/releases/download/v0.9.6/Rush-0.9.6-ARM64.apk",
-  "sizeArm64": 31820533,
-  "sha256Arm64": "d9121862c76b3cf2323ec26e6b87555195bf04ba55f9abef8be6dc9453f37e64",
-  "arm32": "https://github.com/pk72826143/rush-releases/releases/download/v0.9.6/Rush-0.9.6-ARM32.apk",
-  "sizeArm32": 28986107,
-  "sha256Arm32": "ac3e4aa1c311dcb4995364ab1efbac35c3230b90b9b62635b7e9375e3b123321",
-  "signature": "y8bCw5rITe8IDaEZReYasb8CVTaAgJRc2PZKgyVjrQ3/uhch3v/CUC7Of3R4a4/FbLJwFQt21+TDIFDG3YrXxPtSju6TTGcjNDhFMCii+UwENrv56KJ+2rC+1Ru6kd/EpAGu5fjxqzBkUW04sWCPY5YhAOBbcvl6lOUfs15zUTER3TBaSo3QiUccKwDENCr4+jG1HD8EqFCj0CHWKtgyNroqVymSfbAS2B3/wI9ylhbwCfDIfNMOIuZwLw4iji08wzC2opwYlWbX48DV/4DtBYN5Q+7DtMXhp48OT3aQwI7uoQ91ODBx4SbROpWpcp9sZVej1aSCVULV5uOr+We4ifEEUyZQVsAsZg5Aiw4YbbRaM/1DjtZjyTODYSjTH+I10RWUZzXA8zAMcF1NmSux1EuPRWpeyoZ8gHIgdjjPa3kOH33pmZKTySTgIrEFu9AJbKxptL7ZnEC8AZr9Gejp96K1uKlI1ocb3z52FXsHpCYu1D+GBuMlx+CMp7iw2Dzc"
+  "versionCode": 16,
+  "versionName": "0.9.7",
+  "arm64": "https://github.com/pk72826143/rush-releases/releases/download/v0.9.7/Rush-0.9.7-ARM64.apk",
+  "sizeArm64": 31832821,
+  "sha256Arm64": "5e4c8d577d10f79aa4254cb5b6a1ca72ee794002119f23f018774df666569d70",
+  "arm32": "https://github.com/pk72826143/rush-releases/releases/download/v0.9.7/Rush-0.9.7-ARM32.apk",
+  "sizeArm32": 28998395,
+  "sha256Arm32": "639502a0ee10751a884ca4c056138f1f607fda7f99f871c2ce67bdda8986bd94",
+  "signature": "HPsYMQFuNIORfN8ouOrkw+AuuegsnzT+V0TMdbOdKi5M1DX6xRo6QS58Af4Vkf2U1uXNd/Kj308pgA3O139KCtaVoO9ElmkAaGAo1vDWQ8r+kYwKfOgCw63KhwzhsgQqxdow4WTLTf8+raIK9ePMKjfnKcI7btMx3g/wBApUL4iMJagN8+FuL7lz4JDlbVNG2cDQ+a3VVDlcWteS3oTP0rK3UWmmghktFAC7xP1YZDrnlwONsnFjnXDwlkDkxL9vfqbv1/hcU4OHMiKL6xg4MKLAEBOwYw/XxaD6ql5WxkRIT81Rew77MKGrZltRv/kWwkH76BTM8HH5KT2mCws2U68yOoirRrR8ur+Aw6IX9u2Lpg18KjqgBEtj0e2br+5vrdjDIZ5rmGdk+mcu8KLaLv5+ISue/wu+UN1Y/PyWTmggTfzjjLHB90/yPZTGVvhHVJ5Zir+njTEEcg+NXt9vWArdkfSc4zH8DecGRyW//IqDvo58AfZa1sEtxAhLElP/"
 }
