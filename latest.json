@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "sha256Arm32": "821f45b28bec665866eaa0705aa97e7f701547feb00dacb929cd173eed393cf9",
-  "signature": "RIzp501pTnh4g+DTEtk8gfYNH1zhbJCF+eAzz2xaU5yxFjSKm0K3WsWPKDCAqsyslMM2GBEk9Da0Z70IZdN9GuQFqROfWXZxyI8cqCBoZt+m0OFqsh6SIe0eaWiNhY6jO9Knnvq9Dw72kp9sr1S3Oks6l9Nm47aKooUwxYlVF/XO7JkT1CzpjeZoNsOsIy0W0HFvB/9fcKBQ+v2u9DMFZ4cp/3IxlwfvmL4rXXKEoiBXCl3eSBhRGCioHI4i8YHFhcBCirP0rmzx2jc10jXf8i5pGjWyRJmoVnchIPGKyWd1dGpWX0iticTlg3On8BNHqWIqV4PMxOfCRRRpRj4uUPSQIiLcpdhaTek7CR9OwrKei98faF4+6PNl3VVOqGA9vt569+FMuVGMieyFyWXgpY7ff0LI6I2Ktcrl2NQfKQ9auN2RyA5gSvgk2DxN3QZjtD7W/9SAAjxYQ37HMTgw+Ft+58CfkVQp+3qOXdPUZ4X1ziyBgwbAB+CYO9s2s5IL",
-  "arm64": "https://github.com/pk72826143/rush-releases/releases/download/v1.0.0-rc.10/Rush-1.0.0-rc.10-ARM64.apk",
-  "sha256Arm64": "168e8c5ff306cc28d25b423633fd4c33786c8c5461a46bd0d625c8980f0d3a98",
-  "arm32": "https://github.com/pk72826143/rush-releases/releases/download/v1.0.0-rc.10/Rush-1.0.0-rc.10-ARM32.apk",
-  "versionName": "1.0.0-rc.10",
-  "sizeArm64": 32378069,
-  "versionCode": 28,
-  "sizeArm32": 29539547
+  "sha256Arm32": "4f865299c0a51f0953ca149a4900da16b8a218a7a8b6777564432ad04a91f253",
+  "signature": "dJXqKPc/TgZNFJYYOqvBf4naiUd5f+R/pGdgVWwOQoKNwDOxxN5WtSV0Tq9WtA2dqlYIbkOEwx1QcJ1K8q7+0Kflysdl5wp3WjqCXQ8M+KFSatnmi0hJ5/loIDf8FMexZG9doxeXhSAgSPXnzUoXkVEZAUkNm/6jRSi94o3ucAGuOxfOmDW1CZaHGav2kJnHU+JvjYo0qf3WPaVw59V7EzDQ/t9DSFwwl/WwLqbf/yPK9SgxlgkM/vfknaruoZ5JR/7wwhirSeYHsMQDG8ttX1oOIM46/hpStq7F47xr4q4877MPKxgQhB3PJOV0m1Sheqdl4r2NlEA/mu5tvhQzZdTRGDCWxVkMuT8DMWU6jfo5dgYrDsCfc2Ie3/0ZrprarRM0mZQwDbwpIBXgq403OgPzgBE6pDnZdQ5g1uOF8DhwnyCB7DlnwWzdJ9AB7Mx4nXW8RtpLDc8BNtaDz8m7pNSIgEkUHxMtyXJgh4en0gGwb02xEnkAOADlFRaDCN3R",
+  "arm64": "https://github.com/pk72826143/rush-releases/releases/download/v1.0.0-rc.11/Rush-1.0.0-rc.11-ARM64.apk",
+  "sha256Arm64": "81314b41d0b8b8abcfd5958d1d8d514d2aed38680ee061e5fe11d025114e455c",
+  "arm32": "https://github.com/pk72826143/rush-releases/releases/download/v1.0.0-rc.11/Rush-1.0.0-rc.11-ARM32.apk",
+  "versionName": "1.0.0-rc.11",
+  "sizeArm64": 32390357,
+  "versionCode": 29,
+  "sizeArm32": 29551835
 }
