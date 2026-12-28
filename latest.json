@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "versionCode": 19,
-  "versionName": "1.0.0-rc.1",
-  "arm64": "https://github.com/pk72826143/rush-releases/releases/download/v1.0.0-rc.1/Rush-1.0.0-rc.1-ARM64.apk",
-  "sizeArm64": 31849278,
-  "sha256Arm64": "63a927f787c3f9527f6f5f27e875bab7b501ef380eff7dcc9842004bf1dc9ebe",
-  "arm32": "https://github.com/pk72826143/rush-releases/releases/download/v1.0.0-rc.1/Rush-1.0.0-rc.1-ARM32.apk",
-  "sizeArm32": 29014852,
-  "sha256Arm32": "65f2e672647ed47f23a1f50736dc7f5dab3fd8ab971ccfe27edf15b3f950882d",
-  "signature": "FnYen+lz6g8TNJqorYGp5mRoUxAlMO9iRJXAVEOk/FBrfI/1l8U3HTaB4eLB7JaKoMle9QWWyxLaMZ/jqgf+gMdrS6ldM54XVNadAUoV9LFRl9JTUKrxZvlz5c44dkwrdHJCxLseVsZryXTL+KvdRbQSMjWN3N7+f7yh5SzxxfKqk01EO7fcp2hBYWGd8o5Yok/7E20CHJjjRRm0rBSE9OUXUCPU+zA0T14Xpx/vb0foMJ1ncdE287Le5F/oDAuHv2xJioR2GuoP9HVqi04yWgUq2isIgStsgimTZKEohRRM5PEk/cb8vMB57fyHkyTKyA04t+SxvO6LTjeh0Uvl9idgPcIT6g1LDBnM5eXTZFjL+5X+hjGQ5kwMXp0QhplSXZfW9rI+X4VsiM6bLRz96mc2+7AOFJymNsxyRdyYkkhly4vd4FpVZY461AGIWA7LBPC93PDjlGqb432AU3zOybQc4Jzl9LDypouHGpdnbgkgKAodSURJ93+Jkeg4jSAt"
+  "sha256Arm32": "720c45e5c9a92b237b7c685a72964993686e142c91b3ff79749d4f5c5d2a0576",
+  "signature": "Pr0Xb1Eqjqt4XymhHW5Go4VbFEAQ6c3qM1VF66VMZprJZFcKIIDz0+UYBdl8/nrX+wRJjmL+qUdcBNeFSDF55ZpFUzRWXGN4B3SOqy1Ppw4E+uaku8hupl2SYcSBe8ae3fc2Fq2aYAVFfgeLTJvODAly6AeBW0WCYZIIo0KFPbfmuSFaNCx7gw1xBgR1wrwKG8PGlkVeH+8WcyTgSTSjD2sbQoE6ueBpkO7l+N1XseMs835gpYcEKu0O7R6cYfZ4TV/X7HelEldlBaO8Opfqu7GNt/z9pxyjFcmA5p6Ql3rIInRwC3coCFnb1lJDhyDC7V+MZs1cC6cz4ybS450lkzuI8+UawVWQ2u8InsFQT4fsnKWH15+8r9z31IqkxQGMXjWWUVP2TAzFCcB7Gi7Ki4Iu7piVONmag79OSQpezp+zZOgnZiQnt+BvY9iQ7NPhcN9chg95ueoL8io/m/TR0VN7Q0HYJEUUTNp36V9NLPsA9pBSNdejFNwZH2EGWGnM",
+  "arm64": "https://github.com/pk72826143/rush-releases/releases/download/v1.0.0-rc.8/Rush-1.0.0-rc.8-ARM64.apk",
+  "sha256Arm64": "656c3ce35f5d90a1671e05361347e6340b087f3b0e61e9c5457152f01beb2317",
+  "arm32": "https://github.com/pk72826143/rush-releases/releases/download/v1.0.0-rc.8/Rush-1.0.0-rc.8-ARM32.apk",
+  "versionName": "1.0.0-rc.8",
+  "sizeArm64": 31935362,
+  "versionCode": 26,
+  "sizeArm32": 29100936
 }
